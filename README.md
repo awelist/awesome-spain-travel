@@ -1,33 +1,30 @@
-# Awesome Spain Travel [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel)
+# Awesome Spain Travel
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Official & Planning](#official-planning)
+- [Transportation & Rail](#transportation-rail)
+- [Destinations & Regions](#destinations-regions)
+  - [Madrid & Central Spain](#madrid-central-spain)
+  - [Barcelona & Catalonia](#barcelona-catalonia)
+  - [Andalusia & Southern Spain](#andalusia-southern-spain)
+  - [Basque Country & Northern Coast](#basque-country-northern-coast)
+  - [Valencia & Eastern Coast](#valencia-eastern-coast)
+- [Digital Nomad & Remote Work](#digital-nomad-remote-work)
+- [Safety & Emergency Services](#safety-emergency-services)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for traveling in Spain, covering official tourism boards, high-speed rail networks, regional heritage guides, national parks, and digital nomad options.
 
 Spain is a vibrant southwestern European destination celebrated for its rich artistic heritage, diverse regional cultures, high-speed rail networks, and Mediterranean and Atlantic coastlines. This list is intended for cultural travelers, architectural explorers, culinary tourists, and remote professionals.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Official & Planning](#official--planning)
-- [Transportation & Rail](#transportation--rail)
-- [Destinations & Regions](#destinations--regions)
-  - [Madrid & Central Spain](#madrid--central-spain)
-  - [Barcelona & Catalonia](#barcelona--catalonia)
-  - [Andalusia & Southern Spain](#andalusia--southern-spain)
-  - [Basque Country & Northern Coast](#basque-country--northern-coast)
-  - [Valencia & Eastern Coast](#valencia--eastern-coast)
-- [Digital Nomad & Remote Work](#digital-nomad &remote-work)
-- [Safety & Emergency Services](#safety--emergency-services)
-- [Related Awesome Lists](#related-awesome-lists)
-- [Contribute](#contribute)
-- [License](#license)
 
 ## Official & Planning
 
@@ -126,7 +123,7 @@ Practical advice on emergency contacts, medical assistance, and local safety rul
 - [awesome-south-africa-travel](https://github.com/awelist/awesome-south-africa-travel)
 - [awesome-south-korea-travel](https://github.com/awelist/awesome-south-korea-travel)
 - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
